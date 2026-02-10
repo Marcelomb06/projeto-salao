@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento Online - Barbearia Premium</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Menu Fixo -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="logo">💈 Barbearia Premium</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#agendar">Agendar</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><a href="#admin" class="admin-link">Admin</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" title="Alternar tema">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-in">Agende Seu Horário de Forma Rápida e Fácil</h1>
+            <p class="fade-in-delay">Escolha o serviço, selecione o horário e confirme em poucos cliques</p>
+            <a href="#agendar" class="btn btn-primary fade-in-delay-2">Agendar Agora</a>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section class="sobre" id="sobre">
+        <div class="container">
+            <h2>Sobre Nós</h2>
+            <div class="sobre-content">
+                <p>Somos especialistas em cuidados masculinos com mais de 10 anos de experiência. Nossa equipe de profissionais qualificados está pronta para oferecer o melhor atendimento, utilizando produtos de alta qualidade e técnicas modernas.</p>
+                <p>Nosso compromisso é proporcionar uma experiência única, onde estilo, conforto e qualidade se encontram. Agende seu horário e descubra o padrão premium de atendimento.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section class="servicos" id="servicos">
+        <div class="container">
+            <h2>Nossos Serviços</h2>
+            <div class="servicos-grid">
+                <div class="servico-card">
+                    <div class="servico-icon">✂️</div>
+                    <h3>Corte Tradicional</h3>
+                    <p>Corte clássico com acabamento impecável</p>
+                    <div class="servico-info">
+                        <span class="duracao">⏱️ 30 min</span>
+                        <span class="preco">R$ 45,00</span>
+                    </div>
+                    <a href="#agendar" class="btn btn-secondary">Agendar</a>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">💈</div>
+                    <h3>Corte + Barba</h3>
+                    <p>Corte completo com design de barba</p>
+                    <div class="servico-info">
+                        <span class="duracao">⏱️ 50 min</span>
+                        <span class="preco">R$ 70,00</span>
+                    </div>
+                    <a href="#agendar" class="btn btn-secondary">Agendar</a>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">🎨</div>
+                    <h3>Coloração</h3>
+                    <p>Coloração profissional e moderna</p>
+                    <div class="servico-info">
+                        <span class="duracao">⏱️ 60 min</span>
+                        <span class="preco">R$ 90,00</span>
+                    </div>
+                    <a href="#agendar" class="btn btn-secondary">Agendar</a>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">✨</div>
+                    <h3>Tratamento Capilar</h3>
+                    <p>Hidratação e revitalização dos fios</p>
+                    <div class="servico-info">
+                        <span class="duracao">⏱️ 40 min</span>
+                        <span class="preco">R$ 60,00</span>
+                    </div>
+                    <a href="#agendar" class="btn btn-secondary">Agendar</a>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">🪒</div>
+                    <h3>Barba Completa</h3>
+                    <p>Design e acabamento profissional</p>
+                    <div class="servico-info">
+                        <span class="duracao">⏱️ 30 min</span>
+                        <span class="preco">R$ 35,00</span>
+                    </div>
+                    <a href="#agendar" class="btn btn-secondary">Agendar</a>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">👑</div>
+                    <h3>Pacote Premium</h3>
+                    <p>Corte + Barba + Tratamento + Massagem</p>
+                    <div class="servico-info">
+                        <span class="duracao">⏱️ 90 min</span>
+                        <span class="preco">R$ 150,00</span>
+                    </div>
+                    <a href="#agendar" class="btn btn-secondary">Agendar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agendamento -->
+    <section class="agendamento" id="agendar">
+        <div class="container">
+            <h2>Faça Seu Agendamento</h2>
+            <div class="form-container">
+                <form id="agendamentoForm">
+                    <div class="form-group">
+                        <label for="nome">Nome Completo *</label>
+                        <input type="text" id="nome" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="telefone">Telefone *</label>
+                            <input type="tel" id="telefone" placeholder="(00) 00000-0000" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-mail *</label>
+                            <input type="email" id="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="servico">Serviço *</label>
+                            <select id="servico" required>
+                                <option value="">Selecione um serviço</option>
+                                <option value="Corte Tradicional">Corte Tradicional - R$ 45,00</option>
+                                <option value="Corte + Barba">Corte + Barba - R$ 70,00</option>
+                                <option value="Coloração">Coloração - R$ 90,00</option>
+                                <option value="Tratamento Capilar">Tratamento Capilar - R$ 60,00</option>
+                                <option value="Barba Completa">Barba Completa - R$ 35,00</option>
+                                <option value="Pacote Premium">Pacote Premium - R$ 150,00</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="profissional">Profissional *</label>
+                            <select id="profissional" required>
+                                <option value="">Selecione um profissional</option>
+                                <option value="Carlos Silva">Carlos Silva</option>
+                                <option value="João Santos">João Santos</option>
+                                <option value="Pedro Oliveira">Pedro Oliveira</option>
+                                <option value="Lucas Ferreira">Lucas Ferreira</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="data">Data *</label>
+                            <input type="date" id="data" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="horario">Horário *</label>
+                            <select id="horario" required>
+                                <option value="">Selecione um horário</option>
+                                <option value="09:00">09:00</option>
+                                <option value="10:00">10:00</option>
+                                <option value="11:00">11:00</option>
+                                <option value="14:00">14:00</option>
+                                <option value="15:00">15:00</option>
+                                <option value="16:00">16:00</option>
+                                <option value="17:00">17:00</option>
+                                <option value="18:00">18:00</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">Confirmar Agendamento</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="contato" id="contato">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <div class="contato-grid">
+                <div class="contato-card">
+                    <div class="contato-icon">📱</div>
+                    <h3>WhatsApp</h3>
+                    <p>(11) 98765-4321</p>
+                    <a href="https://wa.me/5511987654321" target="_blank" class="btn btn-secondary">Chamar no WhatsApp</a>
+                </div>
+
+                <div class="contato-card">
+                    <div class="contato-icon">📸</div>
+                    <h3>Instagram</h3>
+                    <p>@barbeariapremium</p>
+                    <a href="https://instagram.com/barbeariapremium" target="_blank" class="btn btn-secondary">Seguir no Instagram</a>
+                </div>
+
+                <div class="contato-card">
+                    <div class="contato-icon">📍</div>
+                    <h3>Endereço</h3>
+                    <p>Rua das Flores, 123<br>Centro - São Paulo/SP</p>
+                    <a href="https://maps.google.com" target="_blank" class="btn btn-secondary">Ver no Mapa</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Painel Admin -->
+    <section class="admin" id="admin">
+        <div class="container">
+            <h2>Painel Administrativo</h2>
+            <div class="admin-container">
+                <div class="admin-header">
+                    <h3>Agendamentos</h3>
+                    <button class="btn btn-secondary" onclick="carregarAgendamentos()">🔄 Atualizar</button>
+                </div>
+                <div id="listaAgendamentos" class="agendamentos-lista"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Barbearia Premium. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botão Voltar ao Topo -->
+    <button class="btn-topo" id="btnTopo">↑</button>
+
+    <!-- Modal de Confirmação -->
+    <div class="modal" id="modalConfirmacao">
+        <div class="modal-content">
+            <span class="modal-close" id="modalClose">&times;</span>
+            <div class="modal-icon">✅</div>
+            <h3>Agendamento Confirmado!</h3>
+            <p id="modalMensagem"></p>
+            <button class="btn btn-primary" onclick="fecharModal()">OK</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
